@@ -1,18 +1,9 @@
 Welcome to the AgriChain wiki!
 
 
-Truffle Installation
-
-
-
+**Truffle Installation:**
 
 The following installation code was tested on Ubuntu version 16.04. 
-
-
-
-
-
-
 
 Step 1: Install node and npm:
  
@@ -20,45 +11,19 @@ Windows: https://nodejs.org/en/download/
 Download the .exe and install
 
 
-	Linux: 
-sudo apt-get install curl
+Linux: 
+        sudo apt-get install curl
 	curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
 	sudo apt-get install -y nodejs	
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 Step 2: Install truffle: sudo npm install -g truffle
 documentation: http://truffleframework.com/docs/getting_started/installation
 
 
-
-
-
-
-
-
-
-
 Step 3: Install testrpc: npm install -g ethereumjs-testrpc
         
 	   github repository: https://github.com/ethereumjs/testrpc
-
-
-
 
 
 
@@ -69,58 +34,15 @@ Step 4: Make a new project directory: eg. mkdir TruffleProject
 
 Step 5: Run this command from the project directory: truffle init webpack
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Step 6: Start testrpc by the running the command line: testrpc
 
-
-
 Step 7: Run commands: truffle compile and then truffle migrate
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Step 8: npm run dev to build the app and serve it on http://localhost:8080
          
 documentation: https://github.com/trufflesuite/truffle-init-webpack
 
-
-
-Creating a private blockchain using geth
+**Creating a private blockchain using geth**
 
 Step 9: Install geth
          
