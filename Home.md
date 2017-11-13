@@ -61,13 +61,6 @@ https://geth.ethereum.org/downloads/
 		 	sudo apt-get install ethereum
 
 
-
-
-
-
-
-
-
 Step 10: Creating a private network using geth: Connecting to a private test net:
 
 Sometimes we might not want to connect to the live public network; instead we can choose to create our own private testnet. This is very useful if we don't need to test public contracts and want just to try- or develop on the technology. Since we are the only member of our private network we are responsible for finding all blocks, validating all transactions and executing all smart contracts. This makes development cheaper and easier as we have the ability to flexibly control the inclusion of transactions in our own personal blockchain.
@@ -79,9 +72,6 @@ Step 11:   cd GethProject
            create a new file 'genesis.json' inside GethProject
 
            An example Genesis.json (Copy this to the genesis file) :
-
-
-
 {
     "config": {
         "chainId": 15,
@@ -96,10 +86,6 @@ Step 11:   cd GethProject
         "f41c74c9ae680c1aa78f42e5647a62f353b7bdd2": { "balance": "400000" }
     }
 }
-
-
-
-
 
 
 Step 12: 
@@ -149,7 +135,6 @@ Step 15: Create a password file: Create an empty document and add your accounts 
 
 
 
-
 Step 16: Copy the mine.js file and place it inside your data directory. This file enables the chain to run the proof of work mining only when a transaction has arrived. Thus it enables a customized mining for development environment.
 To get the mine.js file visit:
 https://mega.nz/#!4JJh2IjD!z1nvZxUrbPDyKYi9GIHwaN41uuds6RlQOr4JzOX3aic
@@ -165,13 +150,6 @@ Note: Here --unlock="your first accounts public id", "second account id" and
 
 
 
-
-
-
-
 Step 18: Finally, to attach a second command line to geth console: 
 
 geth attach ipc://home/iiitmk/GethProject/datadir/geth.ipc
-
-
-
