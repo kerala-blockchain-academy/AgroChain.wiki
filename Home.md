@@ -46,7 +46,7 @@ GitHub repository: https://github.com/ethereumjs/testrpc
 
 **Step 8:** npm run dev to build the app and serve it on http://localhost:8080
          
-documentation: https://github.com/trufflesuite/truffle-init-webpack
+Documentation: https://github.com/trufflesuite/truffle-init-webpack
 
 ## Creating a private Blockchain using geth
 
